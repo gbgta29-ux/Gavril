@@ -132,10 +132,10 @@ export default function Home() {
       setCity(currentCity);
       
       await showLoadingIndicator(2000, "Gravando áudio...");
-      await playAudioSequence(1, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/1.mp3');
+      await playAudioSequence(1, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/1111.mp3');
       
       await showLoadingIndicator(2000, "Gravando áudio...");
-      await playAudioSequence(2, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/2.mp3');
+      await playAudioSequence(2, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/222.mp3');
       
       await delay(3000);
       
@@ -147,14 +147,14 @@ export default function Home() {
       addMessage({ type: 'text', text: "Essa foto eu tirei hoje mais cedo ❤🔥" }, 'bot');
       
       await showLoadingIndicator(2000, "Gravando áudio...");
-      await playAudioSequence(3, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/3.mp3');
+      await playAudioSequence(3, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/333.mp3');
 
       await delay(2000);
       const locationText = currentCity === 'do Brasil' ? "no Brasil" : `em ${currentCity}`;
       addMessage({ type: 'text', text: `E estou morando ${locationText}` }, 'bot');
       
       await showLoadingIndicator(2000, "Gravando áudio...");
-      await playAudioSequence(4, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/4.mp3');
+      await playAudioSequence(4, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/444.mp3');
       
       await delay(2000);
       addMessage({ type: 'text', text: "Qual seu nome, bb? 💗" }, 'bot');
@@ -265,7 +265,7 @@ export default function Home() {
       case 'awaiting_amor_permission':
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(5, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/5.mp3');
+        await playAudioSequence(5, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/555.mp3');
         await showLoadingIndicator(3000);
         addMessage({ type: 'text', text: "Acho que vai gostar rsrs , posso mandar ?" }, 'bot');
         setFlowStep('awaiting_after_gostar_response');
@@ -285,16 +285,16 @@ export default function Home() {
       case 'awaiting_after_picante_response':
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(6, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/6.mp3');
-        await playAudioSequence(7, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/7.mp3');
+        await playAudioSequence(6, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/666.mp3');
+        await playAudioSequence(7, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/777.mp3');
         
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(9, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/9.mp3');
+        await playAudioSequence(9, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/99.mp3');
 
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(10, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/10.mp3');
+        await playAudioSequence(10, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/1010.mp3');
 
         await delay(2000);
         addMessage({ type: 'text', text: "quer ver minha bucetinha amorzinho ??" }, 'bot');
@@ -311,7 +311,7 @@ export default function Home() {
         await showLoadingIndicator(2000);
         addMessage({ type: 'video', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/111111111.mp4' }, 'bot');
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(13, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/ElevenLabs_2025-07-29T02_14_20_Keren-Young-Brazilian-Female_pvc_sp110_s30_sb30_v3.mp3');
+        await playAudioSequence(13, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/13-13.mp3');
         addMessage({ type: 'text', text: "eae bb bora chamadinha então ? 🔥" }, 'bot');
         setFlowStep('awaiting_after_audio_14_response');
         setShowInput(true);
@@ -438,6 +438,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
