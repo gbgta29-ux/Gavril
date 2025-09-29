@@ -140,7 +140,7 @@ export default function Home() {
       await delay(3000);
       
       const encodedCity = encodeURIComponent(currentCity === 'do Brasil' ? 'Brasil' : currentCity);
-      const imageUrl = `https://res.cloudinary.com/ds1o8q8uy/image/upload/co_rgb:FF0000,l_text:roboto_46_bold_italic_normal_left:${encodedCity}/fl_layer_apply,x_-150,y_-550/Design_sem_nome_24_mkysip`;
+      const imageUrl = `https://res.cloudinary.com/duvzbbidz/image/upload/co_rgb:000000,l_text:verdana_40_bold_italic_normal_left:${encodedCity}/fl_layer_apply,x_-300,y_150/Design_sem_nome_71_fzcvpi`;
       addMessage({ type: 'image', url: imageUrl }, 'bot');
       
       await delay(2000);
