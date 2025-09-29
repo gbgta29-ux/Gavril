@@ -132,10 +132,10 @@ export default function Home() {
       setCity(currentCity);
       
       await showLoadingIndicator(2000, "Gravando áudio...");
-      await playAudioSequence(1, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/1111.mp3');
+      await playAudioSequence(1, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_37_10_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
       
       await showLoadingIndicator(2000, "Gravando áudio...");
-      await playAudioSequence(2, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/222.mp3');
+      await playAudioSequence(2, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_39_39_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
       
       await delay(3000);
       
@@ -438,6 +438,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
