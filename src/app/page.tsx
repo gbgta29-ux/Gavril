@@ -290,11 +290,11 @@ export default function Home() {
         
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(9, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/99.mp3');
+        await playAudioSequence(8, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/88.mp3');
 
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(10, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/1010.mp3');
+        await playAudioSequence(9, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/99.mp3');
 
         await delay(2000);
         addMessage({ type: 'text', text: "quer ver minha bucetinha amorzinho ??" }, 'bot');
@@ -438,6 +438,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
