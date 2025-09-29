@@ -275,7 +275,7 @@ export default function Home() {
       case 'awaiting_after_gostar_response':
         await delay(3000);
         await showLoadingIndicator(3000);
-        addMessage({ type: 'image', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/bcaeb320-b5bd-4433-a56e-0b6c3945149c-scaled.jpg' }, 'bot');
+        addMessage({ type: 'image', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/Pics-by-@onlyforfan_online191.jpg' }, 'bot');
         await showLoadingIndicator(3000);
         addMessage({ type: 'text', text: "O que você achou bb??" }, 'bot');
         setFlowStep('awaiting_after_picante_response');
@@ -307,9 +307,9 @@ export default function Home() {
       case 'awaiting_after_audio_12_response':
         await delay(3000);
         await showLoadingIndicator(3000);
-        addMessage({ type: 'image', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/1111.jpg' }, 'bot');
+        addMessage({ type: 'image', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/Pics-by-@onlyforfan_online477-scaled.jpg' }, 'bot');
         await showLoadingIndicator(2000);
-        addMessage({ type: 'video', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/111111111.mp4' }, 'bot');
+        addMessage({ type: 'video', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/VIDS-PPVs-@onlyforfan_online21.mp4' }, 'bot');
         await showLoadingIndicator(3000, "Gravando áudio...");
         await playAudioSequence(13, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/1010.mp3');
         addMessage({ type: 'text', text: "eae bb bora chamadinha então ? 🔥" }, 'bot');
@@ -456,3 +456,4 @@ export default function Home() {
     
 
     
+
