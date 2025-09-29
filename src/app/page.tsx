@@ -311,7 +311,7 @@ export default function Home() {
         await showLoadingIndicator(2000);
         addMessage({ type: 'video', url: 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/111111111.mp4' }, 'bot');
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(13, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/13-13.mp3');
+        await playAudioSequence(13, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/1010.mp3');
         addMessage({ type: 'text', text: "eae bb bora chamadinha então ? 🔥" }, 'bot');
         setFlowStep('awaiting_after_audio_14_response');
         setShowInput(true);
@@ -320,9 +320,9 @@ export default function Home() {
       case 'awaiting_after_audio_14_response':
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
-        await playAudioSequence(15, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/ElevenLabs_2025-07-29T02_35_12_Keren-Young-Brazilian-Female_pvc_sp110_s30_sb30_v3.mp3');
-        await playAudioSequence(16, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/ElevenLabs_2025-07-29T02_40_26_Keren-Young-Brazilian-Female_pvc_sp110_s30_sb30_v3.mp3');
-        await playAudioSequence(17, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/ElevenLabs_2025-07-25T22_43_08_Keren-Young-Brazilian-Female_pvc_sp110_s30_sb30_v3.mp3');
+        await playAudioSequence(15, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/11-1-11.mp3');
+        await playAudioSequence(16, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_39_39_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
+        await playAudioSequence(17, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_37_10_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
         await handleCreatePix(1499);
         break;
       
@@ -438,6 +438,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
