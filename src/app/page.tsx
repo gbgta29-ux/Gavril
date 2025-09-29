@@ -216,8 +216,8 @@ export default function Home() {
         setFlowStep('upsell_payment_confirmed');
       } else {
         await showLoadingIndicator(2000, "Gravando áudio...");
-        await playAudioSequence(20, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/ElevenLabs_2025-07-25T23_51_20_Keren-Young-Brazilian-Female_pvc_sp110_s30_sb30_v3.mp3');
-        addMessage({ type: 'text', text: "Amor, acabei de liberar meu número pessoal pra você... Quer pagar só mais R$ 20,00 pra gente conversar por lá? 😏" }, 'bot');
+        await playAudioSequence(20, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T22_47_39_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
+        addMessage({ type: 'text', text: `Amor, acabei de liberar meu número pessoal pra você... Quer pagar só mais R$ 15,00 pra gente conversar por lá? 😏` }, 'bot');
         setFlowStep('payment_confirmed_awaiting_upsell_choice');
       }
     } else {
@@ -232,8 +232,8 @@ export default function Home() {
         addMessage({ type: 'text', text: 'Sim, eu quero!' }, 'user');
         setIsCreatingPix(true);
         await showLoadingIndicator(2000);
-        addMessage({ type: 'text', text: 'Oba! Sabia que você ia querer, amor. Vou gerar o PIX de R$20,00 pra você.' }, 'bot');
-        await handleCreatePix(2000, true);
+        addMessage({ type: 'text', text: 'Oba! Sabia que você ia querer, amor. Vou gerar o PIX de R$15,00 pra você.' }, 'bot');
+        await handleCreatePix(1500, true);
         setIsCreatingPix(false);
 
     } else {
@@ -322,7 +322,7 @@ export default function Home() {
         await playAudioSequence(15, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/11-1-11.mp3');
         await playAudioSequence(16, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_39_39_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
         await playAudioSequence(17, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_37_10_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
-        await handleCreatePix(1499);
+        await handleCreatePix(1000);
         break;
       
       case 'chat_mode':
@@ -380,9 +380,9 @@ export default function Home() {
               <Button
                   onClick={() => {
                     if (flowStep === 'awaiting_pix_payment' && pixData) {
-                      handleCheckPayment(pixData.transactionId, 1499, false);
+                      handleCheckPayment(pixData.transactionId, 1000, false);
                     } else if (flowStep === 'awaiting_upsell_pix_payment' && upsellPixData) {
-                       handleCheckPayment(upsellPixData.transactionId, 2000, true);
+                       handleCheckPayment(upsellPixData.transactionId, 1500, true);
                     }
                   }}
                   disabled={isCheckingPayment || (flowStep === 'awaiting_pix_payment' && !pixData) || (flowStep === 'awaiting_upsell_pix_payment' && !upsellPixData)}
