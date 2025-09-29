@@ -82,9 +82,9 @@ export default function ChatMessage({ message, isAutoPlaying = false }: ChatMess
           <>
             <div className="flex items-center gap-2.5">
               <Image
-                  src="https://imperiumfragrance.shop/wp-content/uploads/2025/07/foto-de-perfil.jpg"
+                  src="https://imperiumfragrance.shop/wp-content/uploads/2025/09/420820664_773088331008174_3755861778535546752_n.jpg"
                   data-ai-hint="woman profile"
-                  alt="Duda"
+                  alt="Sofia Queiroz"
                   width={40}
                   height={40}
                   className="shrink-0 rounded-full object-cover aspect-square"
