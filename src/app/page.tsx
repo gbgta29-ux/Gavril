@@ -322,7 +322,7 @@ export default function Home() {
         await playAudioSequence(15, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/11-1-11.mp3');
         await playAudioSequence(16, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_39_39_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
         await playAudioSequence(17, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_37_10_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
-        await handleCreatePix(1000);
+        await handleCreatePix(1001);
         break;
       
       case 'chat_mode':
@@ -380,7 +380,7 @@ export default function Home() {
               <Button
                   onClick={() => {
                     if (flowStep === 'awaiting_pix_payment' && pixData) {
-                      handleCheckPayment(pixData.transactionId, 1000, false);
+                      handleCheckPayment(pixData.transactionId, 1001, false);
                     } else if (flowStep === 'awaiting_upsell_pix_payment' && upsellPixData) {
                        handleCheckPayment(upsellPixData.transactionId, 1501, true);
                     }
