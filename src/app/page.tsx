@@ -221,7 +221,7 @@ export default function Home() {
         setFlowStep('payment_confirmed_awaiting_upsell_choice');
       }
     } else {
-      await playAudioSequence(19, 'https://imperiumfragrance.shop/wp-content/uploads/2025/07/ElevenLabs_2025-07-26T21_25_01_Keren-Young-Brazilian-Female_pvc_sp110_s30_sb30_v3-1.mp3');
+      await playAudioSequence(19, 'https://imperiumfragrance.shop/wp-content/uploads/2025/10/ElevenLabs_2025-10-06T21_02_06_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
     }
     setIsCheckingPayment(false);
   };
@@ -320,8 +320,8 @@ export default function Home() {
         await delay(3000);
         await showLoadingIndicator(3000, "Gravando áudio...");
         await playAudioSequence(15, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/11-1-11.mp3');
-        await playAudioSequence(16, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_39_39_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
-        await playAudioSequence(17, 'https://imperiumfragrance.shop/wp-content/uploads/2025/09/ElevenLabs_2025-09-29T16_37_10_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
+        await playAudioSequence(16, 'https://imperiumfragrance.shop/wp-content/uploads/2025/10/ElevenLabs_2025-10-06T21_02_06_Xiao-Ya_pvc_sp110_s50_sb75_v3.mp3');
+        await playAudioSequence(17, 'https://imperiumfragrance.shop/wp-content/uploads/2025/10/ElevenLabs_2025-10-06T21_08_57_Xiao-Ya_pvc_sp110_s50_sb75_v3-1.mp3');
         await handleCreatePix(1001);
         break;
       
